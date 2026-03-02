@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# MATLAB autosaves
+*.asv
+*.m~
+
+# MATLAB cache / codegen
+slprj/
+codegen/
+*.mex*
+*.p
+
+# (Optional) large local data you don't want in git
+data_local/
